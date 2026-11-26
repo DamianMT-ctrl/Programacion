@@ -866,7 +866,7 @@ public class VisorCSV {
 
             // PESTAÑA DE VENTAS
             JTable tablaVentas = new JTable(modeloVentas);
-            JButton botonAbrirVentas = new JButton("Abrir CSV de ventas");
+            JButton botonAbrirVentas = new JButton("Abrir CSV de ventas ...");
             botonAbrirVentas.addActionListener(e -> {
                 JFileChooser selector = new JFileChooser();
                 int respuesta = selector.showOpenDialog(ventana);
